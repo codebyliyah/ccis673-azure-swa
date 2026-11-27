@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud OS Lab | Cloud OS Architecture</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Cloud OS Static Lab</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="architecture.html" aria-current="page">Cloud OS Architecture</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Cloud OS vs. Local OS Web Hosting</h1>
+    <p>
+      Flow: <code>Browser</code> &rarr; <code>Azure Static Web Apps Edge &amp; Routing</code> &rarr;
+      <code>Deployed Static Files</code>.
+    </p>
+
+    <section class="card">
+      <h2>What Microsoft Manages vs. What You Manage</h2>
+      <ul>
+        <li><strong>Microsoft (PaaS / Managed):</strong> Host OS patching, hypervisor/container scheduling, TLS termination, edge routing, and underlying storage infrastructure.</li>
+        <li><strong>You (Application &amp; Config):</strong> HTML/CSS/JS files, route/header rules in <code>staticwebapp.config.json</code>, GitHub repository commits, and cost/resource hygiene.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Why HTTPS Alone Does Not Authorize Users or Hide JS Secrets</h2>
+      <p>
+        <strong>Authorization:</strong> HTTPS encrypts data in transit between client and server; it does not verify who the user is or whether their role allows access to a route.
+      </p>
+      <p>
+        <strong>Client-side secrets:</strong> Any string, token, or key inside browser JavaScript is downloaded to the user's machine and can be viewed in browser developer tools even over HTTPS.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Public &amp; synthetic lab data only &bull; Azure Static Web Apps Free Plan</p>
+    </div>
+  </footer>
+</body>
+</html>

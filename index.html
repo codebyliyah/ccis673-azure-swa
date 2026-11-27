@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud OS Lab | Project Overview</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Cloud OS Static Lab</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Overview</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="architecture.html">Cloud OS Architecture</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">CCIS-673 &bull; Operating Systems Design</p>
+      <h1>Deploying a Static Web App on Azure for Students</h1>
+      <p>
+        This site demonstrates a static web deployment pipeline on Azure Static Web Apps (Free plan)
+        and compares cloud-managed hosting against running a local web server on your own operating system.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Interactive Checklist Filter</h2>
+      <p>Select a module area to inspect what is verified for this lab:</p>
+      <div class="btn-group" role="group" aria-label="Filter lab checks">
+        <button type="button" class="btn" data-filter="all">All Checks</button>
+        <button type="button" class="btn secondary" data-filter="deploy">Deployment &amp; CI/CD</button>
+        <button type="button" class="btn secondary" data-filter="os">OS &amp; Security</button>
+      </div>
+      <ul id="check-list" class="check-list">
+        <li data-category="deploy"><strong>GitHub Actions:</strong> Automated build and deploy on push to main.</li>
+        <li data-category="deploy"><strong>Custom 404:</strong> Missing paths return HTTP 404 with <code>404.html</code>.</li>
+        <li data-category="os"><strong>Identity vs. Transport:</strong> HTTPS encrypts transit; authorization checks roles separately.</li>
+        <li data-category="os"><strong>Client Secrets:</strong> Browser JavaScript is public; never embed API keys or secrets.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Public &amp; synthetic lab data only &bull; Azure Static Web Apps Free Plan</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
